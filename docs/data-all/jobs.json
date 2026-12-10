@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:19:51.672162+00:00",
+  "generated_at": "2026-12-10T18:54:23.473888+00:00",
   "location_filter": "Mumbai",
   "keywords": [],
   "note": "All open roles, no keyword filter. Banks are live-scraped; AMCs are aggregated best-effort from Naukri/Indeed, plus a manual LinkedIn search link.",
@@ -50,41 +50,11 @@
     },
     {
       "company": "HSBC",
-      "title": "CA Industrial Trainee (12 Months)",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612736933",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612736933",
-      "posted": 1796220046,
-      "source": "Careers site",
-      "is_new": true
-    },
-    {
-      "company": "HSBC",
-      "title": "AM Customer Service - Complaints",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612664606",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612664606",
-      "posted": 1795001216,
-      "source": "Careers site",
-      "is_new": false
-    },
-    {
-      "company": "HSBC",
       "title": "AVP Sales and Distribution",
       "location": "Mumbai, Maharashtra, India",
       "id": "hsbc-563774612295160",
       "url": "https://portal.careers.hsbc.com/careers/job/563774612295160",
       "posted": 1789669228,
-      "source": "Careers site",
-      "is_new": false
-    },
-    {
-      "company": "HSBC",
-      "title": "Assistant Manager Employee Workplace Solutions, MSF",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612447483",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612447483",
-      "posted": 1791734631,
       "source": "Careers site",
       "is_new": false
     },
@@ -110,11 +80,11 @@
     },
     {
       "company": "HSBC",
-      "title": "CA Industrial Trainee",
+      "title": "CA Industrial Trainee (12 Months)",
       "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612167017",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612167017",
-      "posted": 1787801166,
+      "id": "hsbc-563774612736933",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612736933",
+      "posted": 1796220046,
       "source": "Careers site",
       "is_new": false
     },
@@ -130,6 +100,16 @@
     },
     {
       "company": "HSBC",
+      "title": "Manager, RF Mid Office",
+      "location": "Mumbai, Maharashtra, India",
+      "id": "hsbc-563774612242878",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612242878",
+      "posted": 1789117819,
+      "source": "Careers site",
+      "is_new": false
+    },
+    {
+      "company": "HSBC",
       "title": "VP - Head Operations Gift City",
       "location": "Mumbai, Maharashtra, India",
       "id": "hsbc-563774612129345",
@@ -140,11 +120,31 @@
     },
     {
       "company": "HSBC",
-      "title": "VP Sales and Distribution",
+      "title": "VP-Client Services,IFS",
       "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612298480",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612298480",
-      "posted": 1789693541,
+      "id": "hsbc-563774612738576",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612738576",
+      "posted": 1796272875,
+      "source": "Careers site",
+      "is_new": false
+    },
+    {
+      "company": "HSBC",
+      "title": "Vice President - EcoSystems and Partnerships",
+      "location": "Mumbai, Maharashtra, India",
+      "id": "hsbc-563774612733678",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612733678",
+      "posted": 1796189422,
+      "source": "Careers site",
+      "is_new": false
+    },
+    {
+      "company": "HSBC",
+      "title": "Vice President - Portfolio Counsellor",
+      "location": "Mumbai, Maharashtra, India",
+      "id": "hsbc-563774612538366",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612538366",
+      "posted": 1793003079,
       "source": "Careers site",
       "is_new": false
     },
@@ -161,21 +161,31 @@
     },
     {
       "company": "JPMorgan",
-      "title": "Testing Associate - Client Tax",
+      "title": "Lead Software Engineer - Python, AWS, AI",
       "location": "Mumbai, Maharashtra, India",
-      "id": "jpm-210812793",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812793",
-      "posted": "2026-12-09",
+      "id": "jpm-210813128",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813128",
+      "posted": "2026-12-10",
       "source": "Careers site",
       "is_new": true
     },
     {
       "company": "JPMorgan",
-      "title": "Associate - Legal Counsel - Cross Border - Asset & Wealth Management",
+      "title": "Lead Architect - Java, Kubernetes",
       "location": "Mumbai, Maharashtra, India",
-      "id": "jpm-210809187",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809187",
-      "posted": "2026-12-09",
+      "id": "jpm-210804187",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804187",
+      "posted": "2026-12-10",
+      "source": "Careers site",
+      "is_new": false
+    },
+    {
+      "company": "JPMorgan",
+      "title": "Software Engineer III-Java Full Stack",
+      "location": "Mumbai, Maharashtra, India",
+      "id": "jpm-210805374",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805374",
+      "posted": "2026-12-10",
       "source": "Careers site",
       "is_new": false
     },
