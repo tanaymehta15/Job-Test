@@ -1,11 +1,65 @@
 [
   {
     "company": "JPMorgan",
-    "title": "Lead Software Engineer - Python, AWS, AI",
+    "title": "India Direct Custody Operations - Designated Depository Participant Services (DDP) - Associate",
     "location": "Mumbai, Maharashtra, India",
-    "id": "jpm-210813128",
-    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813128",
-    "posted": "2026-12-10",
+    "id": "jpm-210808673",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808673",
+    "posted": "2026-12-11",
+    "source": "Careers site"
+  },
+  {
+    "company": "JPMorgan",
+    "title": "Lead Software Engineer - Java Fullstack, ReactJS",
+    "location": "Mumbai, Maharashtra, India",
+    "id": "jpm-210814289",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814289",
+    "posted": "2026-12-11",
+    "source": "Careers site"
+  },
+  {
+    "company": "JPMorgan",
+    "title": "Associate-Compliance and Ops Risk Test Lead",
+    "location": "Mumbai, Maharashtra, India",
+    "id": "jpm-210814786",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814786",
+    "posted": "2026-12-11",
+    "source": "Careers site"
+  },
+  {
+    "company": "JPMorgan",
+    "title": "Data Operations Analyst",
+    "location": "Mumbai, Maharashtra, India",
+    "id": "jpm-210815430",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815430",
+    "posted": "2026-12-11",
+    "source": "Careers site"
+  },
+  {
+    "company": "HSBC",
+    "title": "Assistant Manager - Branch Operations",
+    "location": "Mumbai, Maharashtra, India",
+    "id": "hsbc-563774612767754",
+    "url": "https://portal.careers.hsbc.com/careers/job/563774612767754",
+    "posted": 1796642907,
+    "source": "Careers site"
+  },
+  {
+    "company": "HSBC",
+    "title": "Vice President -Premier Plus Relationship Manager (Rajkot)",
+    "location": "Mumbai, Maharashtra, India",
+    "id": "hsbc-563774612803938",
+    "url": "https://portal.careers.hsbc.com/careers/job/563774612803938",
+    "posted": 1796888844,
+    "source": "Careers site"
+  },
+  {
+    "company": "HSBC",
+    "title": "Assistant Manager Employee Workplace Solutions, Mobile Sales Force",
+    "location": "Mumbai, Maharashtra, India",
+    "id": "hsbc-563774612741861",
+    "url": "https://portal.careers.hsbc.com/careers/job/563774612741861",
+    "posted": 1796303747,
     "source": "Careers site"
   }
 ]
