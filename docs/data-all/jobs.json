@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:54:28.508937+00:00",
+  "generated_at": "2026-12-13T18:25:42.650362+00:00",
   "location_filter": "Mumbai",
   "keywords": [],
   "note": "All open roles, no keyword filter. Banks are live-scraped; AMCs are aggregated best-effort from Naukri/Indeed, plus a manual LinkedIn search link.",
@@ -50,13 +50,23 @@
     },
     {
       "company": "HSBC",
-      "title": "Vice President India Management Cyber Security",
+      "title": "Assistant Manager Sales and Distribution - Apprentice (12 Months)",
       "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612750385",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612750385",
-      "posted": 1796369609,
+      "id": "hsbc-563774612597981",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612597981",
+      "posted": 1793910650,
       "source": "Careers site",
-      "is_new": true
+      "is_new": false
+    },
+    {
+      "company": "HSBC",
+      "title": "Assistant Vice President - SALES AND DISTRIBUTION - CHANNEL SALES • CHANNEL SALES",
+      "location": "Mumbai, Maharashtra, India",
+      "id": "hsbc-563774612629978",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612629978",
+      "posted": 1794451931,
+      "source": "Careers site",
+      "is_new": false
     },
     {
       "company": "HSBC",
@@ -70,51 +80,31 @@
     },
     {
       "company": "HSBC",
-      "title": "Assistant Vice President Premier Relationship Manager",
+      "title": "BI Visualisation Development",
       "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612739483",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612739483",
-      "posted": 1796281704,
+      "id": "hsbc-563774612332661",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612332661",
+      "posted": 1790233377,
       "source": "Careers site",
       "is_new": false
     },
     {
       "company": "HSBC",
-      "title": "Assistant Vice President, Asset Analytics",
+      "title": "VP - Head Operations Gift City",
       "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612742146",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612742146",
-      "posted": 1796305574,
+      "id": "hsbc-563774612129345",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612129345",
+      "posted": 1787052456,
       "source": "Careers site",
       "is_new": false
     },
     {
       "company": "HSBC",
-      "title": "Associate Corporate Relationship Support Manager",
+      "title": "VP Sales and Distribution",
       "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612404506",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612404506",
-      "posted": 1791204230,
-      "source": "Careers site",
-      "is_new": false
-    },
-    {
-      "company": "HSBC",
-      "title": "Senior Cost Optimisation Manager",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612738775",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612738775",
-      "posted": 1796276925,
-      "source": "Careers site",
-      "is_new": false
-    },
-    {
-      "company": "HSBC",
-      "title": "VP-Client Services,IFS",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612738576",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612738576",
-      "posted": 1796272875,
+      "id": "hsbc-563774612298480",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612298480",
+      "posted": 1789693541,
       "source": "Careers site",
       "is_new": false
     },
@@ -130,11 +120,11 @@
     },
     {
       "company": "HSBC",
-      "title": "Vice President Premier Plus Relationship Manager",
+      "title": "Vice President- Equities",
       "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612739287",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612739287",
-      "posted": 1796281914,
+      "id": "hsbc-563774612593247",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612593247",
+      "posted": 1793829401,
       "source": "Careers site",
       "is_new": false
     },
@@ -145,6 +135,16 @@
       "id": "hsbc-563774612537506",
       "url": "https://portal.careers.hsbc.com/careers/job/563774612537506",
       "posted": 1792995250,
+      "source": "Careers site",
+      "is_new": false
+    },
+    {
+      "company": "HSBC",
+      "title": "Virtual Relationship Manager OI",
+      "location": "Mumbai, Maharashtra, India",
+      "id": "hsbc-563774612537508",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612537508",
+      "posted": 1792995008,
       "source": "Careers site",
       "is_new": false
     },
@@ -161,20 +161,20 @@
     },
     {
       "company": "JPMorgan",
-      "title": "Executive Director - Strategy & Analytics - Card Fraud Prevention",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "jpm-210814718",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814718",
-      "posted": "2026-12-11",
-      "source": "Careers site",
-      "is_new": true
-    },
-    {
-      "company": "JPMorgan",
       "title": "Associate-Compliance and Ops Risk Test Lead",
       "location": "Mumbai, Maharashtra, India",
       "id": "jpm-210814786",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814786",
+      "posted": "2026-12-11",
+      "source": "Careers site",
+      "is_new": false
+    },
+    {
+      "company": "JPMorgan",
+      "title": "Executive Director - Strategy & Analytics - Card Fraud Prevention",
+      "location": "Mumbai, Maharashtra, India",
+      "id": "jpm-210814718",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814718",
       "posted": "2026-12-11",
       "source": "Careers site",
       "is_new": false
