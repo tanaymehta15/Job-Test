@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:53:23.878187+00:00",
+  "generated_at": "2026-12-15T23:39:27.716943+00:00",
   "location_filter": "Mumbai",
   "keywords": [
     "Equity",
@@ -36,6 +36,15 @@
       "posted": "",
       "manual_check": true,
       "is_new": false
+    },
+    {
+      "company": "JPMorgan",
+      "title": "Asset Management MAS Business Management-Associate",
+      "location": "Mumbai, Maharashtra, India",
+      "id": "jpm-210815784",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815784",
+      "posted": "2026-12-15",
+      "is_new": true
     }
   ]
 }
