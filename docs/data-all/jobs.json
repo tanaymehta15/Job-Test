@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:30:50.875914+00:00",
+  "generated_at": "2026-12-18T10:01:11.135783+00:00",
   "location_filter": "Mumbai",
   "keywords": [],
   "note": "All open roles, no keyword filter. Banks are live-scraped; AMCs are aggregated best-effort from Naukri/Indeed, plus a manual LinkedIn search link.",
@@ -46,106 +46,6 @@
       "url": "https://www.linkedin.com/jobs/search/?keywords=HDFC%20Asset%20Management&location=Mumbai%2C%20India",
       "posted": "",
       "manual_check": true,
-      "is_new": false
-    },
-    {
-      "company": "HSBC",
-      "title": "Vice President - Payment Services",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612832495",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612832495",
-      "posted": 1797433103,
-      "source": "Careers site",
-      "is_new": true
-    },
-    {
-      "company": "HSBC",
-      "title": "Vice President INM GPS Technology Engineering",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612792742",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612792742",
-      "posted": 1796704779,
-      "source": "Careers site",
-      "is_new": true
-    },
-    {
-      "company": "HSBC",
-      "title": "Assistant Manager Sales and Distribution - Apprentice (12 Months)",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612597981",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612597981",
-      "posted": 1793910650,
-      "source": "Careers site",
-      "is_new": false
-    },
-    {
-      "company": "HSBC",
-      "title": "Associate Vice President - Data Analytics and Transformation",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612457658",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612457658",
-      "posted": 1791851861,
-      "source": "Careers site",
-      "is_new": false
-    },
-    {
-      "company": "HSBC",
-      "title": "Clt Relationship Mgmt - Supt CA intern",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612657749",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612657749",
-      "posted": 1794890361,
-      "source": "Careers site",
-      "is_new": false
-    },
-    {
-      "company": "HSBC",
-      "title": "Manager Employee Workplace Solutions, MSF",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612447461",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612447461",
-      "posted": 1791732488,
-      "source": "Careers site",
-      "is_new": false
-    },
-    {
-      "company": "HSBC",
-      "title": "Premier Service Manager",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612765633",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612765633",
-      "posted": 1796640228,
-      "source": "Careers site",
-      "is_new": false
-    },
-    {
-      "company": "HSBC",
-      "title": "VP - Head Operations Gift City",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612129345",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612129345",
-      "posted": 1787052456,
-      "source": "Careers site",
-      "is_new": false
-    },
-    {
-      "company": "HSBC",
-      "title": "Vice President - Portfolio Counsellor",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612538366",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612538366",
-      "posted": 1793003079,
-      "source": "Careers site",
-      "is_new": false
-    },
-    {
-      "company": "HSBC",
-      "title": "Virtual Relationship Manager OI",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612537506",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612537506",
-      "posted": 1792995250,
-      "source": "Careers site",
       "is_new": false
     },
     {
