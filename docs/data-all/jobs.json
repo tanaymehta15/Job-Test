@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:37:45.701499+00:00",
+  "generated_at": "2026-12-20T09:43:53.500869+00:00",
   "location_filter": "Mumbai",
   "keywords": [],
   "note": "All open roles, no keyword filter. Banks are live-scraped; AMCs are aggregated best-effort from Naukri/Indeed, plus a manual LinkedIn search link.",
@@ -50,33 +50,43 @@
     },
     {
       "company": "HSBC",
-      "title": "Associate Vice President- Credit Operations",
+      "title": "Assistant Vice President - Strategic Business Intelligence",
       "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612739747",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612739747",
-      "posted": 1796288007,
+      "id": "hsbc-563774612819961",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612819961",
+      "posted": 1797242665,
       "source": "Careers site",
       "is_new": true
     },
     {
       "company": "HSBC",
-      "title": "Assistant Manager - Branch Operations",
+      "title": "Business Development",
       "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612767754",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612767754",
-      "posted": 1796642907,
+      "id": "hsbc-563774612856422",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612856422",
+      "posted": 1797542501,
       "source": "Careers site",
-      "is_new": false
+      "is_new": true
     },
     {
       "company": "HSBC",
-      "title": "Assistant Manager Employee Workplace Solutions, Mobile Sales Force",
+      "title": "Cybersecurity Specialist",
       "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612741861",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612741861",
-      "posted": 1796303747,
+      "id": "hsbc-563774612834506",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612834506",
+      "posted": 1797489102,
       "source": "Careers site",
-      "is_new": false
+      "is_new": true
+    },
+    {
+      "company": "HSBC",
+      "title": "Vice President - Finance",
+      "location": "Mumbai, Maharashtra, India",
+      "id": "hsbc-563774612828593",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612828593",
+      "posted": 1797396274,
+      "source": "Careers site",
+      "is_new": true
     },
     {
       "company": "HSBC",
@@ -90,21 +100,11 @@
     },
     {
       "company": "HSBC",
-      "title": "BI Visualisation Development",
+      "title": "Associate Vice President- Credit Operations",
       "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612332661",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612332661",
-      "posted": 1790233377,
-      "source": "Careers site",
-      "is_new": false
-    },
-    {
-      "company": "HSBC",
-      "title": "Manager - Tax",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612803122",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612803122",
-      "posted": 1796878151,
+      "id": "hsbc-563774612739747",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612739747",
+      "posted": 1796288007,
       "source": "Careers site",
       "is_new": false
     },
@@ -120,11 +120,21 @@
     },
     {
       "company": "HSBC",
-      "title": "SVP Product Control",
+      "title": "Vice President - Payment Services",
       "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612583957",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612583957",
-      "posted": 1793695433,
+      "id": "hsbc-563774612832495",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612832495",
+      "posted": 1797433103,
+      "source": "Careers site",
+      "is_new": false
+    },
+    {
+      "company": "HSBC",
+      "title": "Vice President - Portfolio Counsellor",
+      "location": "Mumbai, Maharashtra, India",
+      "id": "hsbc-563774612538366",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612538366",
+      "posted": 1793003079,
       "source": "Careers site",
       "is_new": false
     },
@@ -135,16 +145,6 @@
       "id": "hsbc-563774612804025",
       "url": "https://portal.careers.hsbc.com/careers/job/563774612804025",
       "posted": 1796891000,
-      "source": "Careers site",
-      "is_new": false
-    },
-    {
-      "company": "HSBC",
-      "title": "Vice President -Premier Plus Relationship Manager (Rajkot)",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612803938",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612803938",
-      "posted": 1796888844,
       "source": "Careers site",
       "is_new": false
     },
@@ -167,37 +167,7 @@
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210703311",
       "posted": "2026-12-18",
       "source": "Careers site",
-      "is_new": true
-    },
-    {
-      "company": "JPMorgan",
-      "title": "Payment Lifecycle_Vice President",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "jpm-210816580",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816580",
-      "posted": "2026-12-18",
-      "source": "Careers site",
-      "is_new": true
-    },
-    {
-      "company": "JPMorgan",
-      "title": "Software Engineer III",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "jpm-210805440",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805440",
-      "posted": "2026-12-18",
-      "source": "Careers site",
-      "is_new": true
-    },
-    {
-      "company": "JPMorgan",
-      "title": "Software Engineer III",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "jpm-210814477",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814477",
-      "posted": "2026-12-18",
-      "source": "Careers site",
-      "is_new": true
+      "is_new": false
     },
     {
       "company": "JPMorgan",
@@ -211,10 +181,30 @@
     },
     {
       "company": "JPMorgan",
-      "title": "Research Analyst",
+      "title": "Payment Lifecycle_Vice President",
       "location": "Mumbai, Maharashtra, India",
-      "id": "jpm-210805463",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805463",
+      "id": "jpm-210816580",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816580",
+      "posted": "2026-12-18",
+      "source": "Careers site",
+      "is_new": false
+    },
+    {
+      "company": "JPMorgan",
+      "title": "Software Engineer III",
+      "location": "Mumbai, Maharashtra, India",
+      "id": "jpm-210805440",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805440",
+      "posted": "2026-12-18",
+      "source": "Careers site",
+      "is_new": false
+    },
+    {
+      "company": "JPMorgan",
+      "title": "Software Engineer III",
+      "location": "Mumbai, Maharashtra, India",
+      "id": "jpm-210814477",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814477",
       "posted": "2026-12-18",
       "source": "Careers site",
       "is_new": false
