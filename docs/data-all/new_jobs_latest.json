@@ -1,38 +1,92 @@
 [
   {
-    "company": "HSBC",
-    "title": "Business Development",
+    "company": "JPMorgan",
+    "title": "Credit Strategy Manager - Card Portfolio Risk Strategy",
     "location": "Mumbai, Maharashtra, India",
-    "id": "hsbc-563774612856422",
-    "url": "https://portal.careers.hsbc.com/careers/job/563774612856422",
-    "posted": 1797542501,
+    "id": "jpm-210814687",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814687",
+    "posted": "2026-12-21",
+    "source": "Careers site"
+  },
+  {
+    "company": "JPMorgan",
+    "title": "Credit Strategy Associate - Card Portfolio Risk Strategy",
+    "location": "Mumbai, Maharashtra, India",
+    "id": "jpm-210814688",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814688",
+    "posted": "2026-12-21",
+    "source": "Careers site"
+  },
+  {
+    "company": "JPMorgan",
+    "title": "AWM Credit Risk Associate",
+    "location": "Mumbai, Maharashtra, India",
+    "id": "jpm-210816591",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816591",
+    "posted": "2026-12-21",
+    "source": "Careers site"
+  },
+  {
+    "company": "JPMorgan",
+    "title": "Vice President - Reconciliations Product Development",
+    "location": "Mumbai, Maharashtra, India",
+    "id": "jpm-210817322",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817322",
+    "posted": "2026-12-21",
+    "source": "Careers site"
+  },
+  {
+    "company": "JPMorgan",
+    "title": "Payment Lifecycle Specialist",
+    "location": "Mumbai, Maharashtra, India",
+    "id": "jpm-210817792",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817792",
+    "posted": "2026-12-21",
+    "source": "Careers site"
+  },
+  {
+    "company": "JPMorgan",
+    "title": "Payment Lifecycle Analyst",
+    "location": "Mumbai, Maharashtra, India",
+    "id": "jpm-210817806",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817806",
+    "posted": "2026-12-21",
+    "source": "Careers site"
+  },
+  {
+    "company": "JPMorgan",
+    "title": "Payment Lifecycle Associate I",
+    "location": "Mumbai, Maharashtra, India",
+    "id": "jpm-210817832",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817832",
+    "posted": "2026-12-21",
+    "source": "Careers site"
+  },
+  {
+    "company": "JPMorgan",
+    "title": "Investor Relations- Private Equity Group",
+    "location": "Mumbai, Maharashtra, India",
+    "id": "jpm-210818235",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818235",
+    "posted": "2026-12-21",
     "source": "Careers site"
   },
   {
     "company": "HSBC",
-    "title": "Cybersecurity Specialist",
+    "title": "Senior Corporate Banking Director",
     "location": "Mumbai, Maharashtra, India",
-    "id": "hsbc-563774612834506",
-    "url": "https://portal.careers.hsbc.com/careers/job/563774612834506",
-    "posted": 1797489102,
+    "id": "hsbc-563774612899607",
+    "url": "https://portal.careers.hsbc.com/careers/job/563774612899607",
+    "posted": 1797823099,
     "source": "Careers site"
   },
   {
     "company": "HSBC",
-    "title": "Assistant Vice President - Strategic Business Intelligence",
+    "title": "Vice President - Enterprise Talent Operations",
     "location": "Mumbai, Maharashtra, India",
-    "id": "hsbc-563774612819961",
-    "url": "https://portal.careers.hsbc.com/careers/job/563774612819961",
-    "posted": 1797242665,
-    "source": "Careers site"
-  },
-  {
-    "company": "HSBC",
-    "title": "Vice President - Finance",
-    "location": "Mumbai, Maharashtra, India",
-    "id": "hsbc-563774612828593",
-    "url": "https://portal.careers.hsbc.com/careers/job/563774612828593",
-    "posted": 1797396274,
+    "id": "hsbc-563774612794176",
+    "url": "https://portal.careers.hsbc.com/careers/job/563774612794176",
+    "posted": 1796721732,
     "source": "Careers site"
   }
 ]
