@@ -1,110 +1,56 @@
 [
   {
     "company": "JPMorgan",
-    "title": "Specialty Product Associate",
+    "title": "Regulatory Reporting Associate",
     "location": "Mumbai, Maharashtra, India",
-    "id": "jpm-210816560",
-    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816560",
-    "posted": "2026-12-22",
+    "id": "jpm-210809947",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809947",
+    "posted": "2026-12-23",
     "source": "Careers site"
   },
   {
     "company": "JPMorgan",
-    "title": "Client Ops Associate",
+    "title": "Software Engineer II - Java Spring Boot + React + AWS",
     "location": "Mumbai, Maharashtra, India",
-    "id": "jpm-210817781",
-    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817781",
-    "posted": "2026-12-22",
+    "id": "jpm-210819007",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819007",
+    "posted": "2026-12-23",
     "source": "Careers site"
   },
   {
     "company": "JPMorgan",
-    "title": "Trade Lifecyle Analyst",
+    "title": "Lead Software Engineer - Full Stack/AI Engineer",
     "location": "Mumbai, Maharashtra, India",
-    "id": "jpm-210817835",
-    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817835",
-    "posted": "2026-12-22",
+    "id": "jpm-210819225",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819225",
+    "posted": "2026-12-23",
     "source": "Careers site"
   },
   {
     "company": "JPMorgan",
-    "title": "Commercial & Investment Bank Chief Analytics Office- AI Governance - Senior Associate",
+    "title": "Asset Servicing Specialist",
     "location": "Mumbai, Maharashtra, India",
-    "id": "jpm-210817852",
-    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817852",
-    "posted": "2026-12-22",
+    "id": "jpm-210819292",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819292",
+    "posted": "2026-12-23",
     "source": "Careers site"
   },
   {
     "company": "JPMorgan",
-    "title": "Payment Lifecycle Specialist",
+    "title": "Payment Lifecycle Manager II",
     "location": "Mumbai, Maharashtra, India",
-    "id": "jpm-210818674",
-    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818674",
-    "posted": "2026-12-22",
-    "source": "Careers site"
-  },
-  {
-    "company": "JPMorgan",
-    "title": "Fund Servicing Associate I",
-    "location": "Mumbai, Maharashtra, India",
-    "id": "jpm-210818741",
-    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818741",
-    "posted": "2026-12-22",
+    "id": "jpm-210819427",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819427",
+    "posted": "2026-12-23",
     "source": "Careers site"
   },
   {
     "company": "HSBC",
-    "title": "Assistant Manager - Receivable Finance Mid Office",
+    "title": "Sales Manager - Institutional Sales",
     "location": "Mumbai, Maharashtra, India",
-    "id": "hsbc-563774612834303",
-    "url": "https://portal.careers.hsbc.com/careers/job/563774612834303",
-    "posted": 1797489313,
-    "source": "Careers site"
-  },
-  {
-    "company": "HSBC",
-    "title": "Client Relationship Support (Apprentice - 12 Months)",
-    "location": "Mumbai, Maharashtra, India",
-    "id": "hsbc-563774612867207",
-    "url": "https://portal.careers.hsbc.com/careers/job/563774612867207",
-    "posted": 1797700129,
-    "source": "Careers site"
-  },
-  {
-    "company": "HSBC",
-    "title": "Client Relationship Management - Apprentice (12 Months)",
-    "location": "Mumbai, Maharashtra, India",
-    "id": "hsbc-563774612737372",
-    "url": "https://portal.careers.hsbc.com/careers/job/563774612737372",
-    "posted": 1796226772,
-    "source": "Careers site"
-  },
-  {
-    "company": "HSBC",
-    "title": "HR Operations - Retirement Benefits (Apprentice - 12 Months)",
-    "location": "Mumbai, Maharashtra, India",
-    "id": "hsbc-563774612811907",
-    "url": "https://portal.careers.hsbc.com/careers/job/563774612811907",
-    "posted": 1797186056,
-    "source": "Careers site"
-  },
-  {
-    "company": "HSBC",
-    "title": "Manager Payment Services",
-    "location": "Mumbai, Maharashtra, India",
-    "id": "hsbc-563774612830038",
-    "url": "https://portal.careers.hsbc.com/careers/job/563774612830038",
-    "posted": 1797412330,
-    "source": "Careers site"
-  },
-  {
-    "company": "HSBC",
-    "title": "AM Premier Services",
-    "location": "Mumbai, Maharashtra, India",
-    "id": "hsbc-563774612835780",
-    "url": "https://portal.careers.hsbc.com/careers/job/563774612835780",
-    "posted": 1797504209,
+    "id": "hsbc-563774612929086",
+    "url": "https://portal.careers.hsbc.com/careers/job/563774612929086",
+    "posted": 1797935543,
     "source": "Careers site"
   }
 ]
