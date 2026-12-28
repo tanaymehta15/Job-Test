@@ -1,11 +1,74 @@
 [
   {
     "company": "JPMorgan",
-    "title": "Executive Director - India Lead OTC Derivative Settlement",
+    "title": "Software Engineer III - Java FSD",
     "location": "Mumbai, Maharashtra, India",
-    "id": "jpm-210815823",
-    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815823",
-    "posted": "2026-12-24",
+    "id": "jpm-210807801",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807801",
+    "posted": "2026-12-28",
+    "source": "Careers site"
+  },
+  {
+    "company": "JPMorgan",
+    "title": "Lead Technical Program Manager",
+    "location": "Mumbai, Maharashtra, India",
+    "id": "jpm-210812781",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812781",
+    "posted": "2026-12-28",
+    "source": "Careers site"
+  },
+  {
+    "company": "JPMorgan",
+    "title": "Trading Lifecycle Associate -Marketing Materials Support",
+    "location": "Mumbai, Maharashtra, India",
+    "id": "jpm-210817957",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817957",
+    "posted": "2026-12-28",
+    "source": "Careers site"
+  },
+  {
+    "company": "JPMorgan",
+    "title": "Senior Lead Site Reliability Engineer",
+    "location": "Mumbai, Maharashtra, India",
+    "id": "jpm-210818688",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818688",
+    "posted": "2026-12-28",
+    "source": "Careers site"
+  },
+  {
+    "company": "JPMorgan",
+    "title": "Associate - Data Scientist",
+    "location": "Mumbai, Maharashtra, India",
+    "id": "jpm-210819436",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819436",
+    "posted": "2026-12-28",
+    "source": "Careers site"
+  },
+  {
+    "company": "JPMorgan",
+    "title": "Payment Lifecycle Analyst - Sanctions Team Lead",
+    "location": "Mumbai, Maharashtra, India",
+    "id": "jpm-210819763",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819763",
+    "posted": "2026-12-28",
+    "source": "Careers site"
+  },
+  {
+    "company": "JPMorgan",
+    "title": "Trade Lifecycle Analyst",
+    "location": "Mumbai, Maharashtra, India",
+    "id": "jpm-210819972",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819972",
+    "posted": "2026-12-28",
+    "source": "Careers site"
+  },
+  {
+    "company": "JPMorgan",
+    "title": "Payment Lifecycle Specialist",
+    "location": "Mumbai, Maharashtra, India",
+    "id": "jpm-210819977",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819977",
+    "posted": "2026-12-28",
     "source": "Careers site"
   }
 ]
