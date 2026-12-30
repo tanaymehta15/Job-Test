@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:37:56.014662+00:00",
+  "generated_at": "2026-12-30T11:14:57.524599+00:00",
   "location_filter": "Mumbai",
   "keywords": [],
   "note": "All open roles, no keyword filter. Banks are live-scraped; AMCs are aggregated best-effort from Naukri/Indeed, plus a manual LinkedIn search link.",
@@ -50,81 +50,81 @@
     },
     {
       "company": "HSBC",
+      "title": "AVP Senior Premier Relationship Manager",
+      "location": "Mumbai, Maharashtra, India",
+      "id": "hsbc-563774612945566",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612945566",
+      "posted": 1798453724,
+      "source": "Careers site",
+      "is_new": true
+    },
+    {
+      "company": "HSBC",
+      "title": "Head - Sales Network Management",
+      "location": "Mumbai, Maharashtra, India",
+      "id": "hsbc-563774612941574",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612941574",
+      "posted": 1798120652,
+      "source": "Careers site",
+      "is_new": true
+    },
+    {
+      "company": "HSBC",
+      "title": "Vice President and Area Head Mumbai-\t Mobile Sales Force",
+      "location": "Mumbai, Maharashtra, India",
+      "id": "hsbc-563774612938916",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612938916",
+      "posted": 1798085250,
+      "source": "Careers site",
+      "is_new": true
+    },
+    {
+      "company": "HSBC",
       "title": "Assistant Vice President , International Product",
       "location": "Mumbai, Maharashtra, India",
       "id": "hsbc-563774612944950",
       "url": "https://portal.careers.hsbc.com/careers/job/563774612944950",
       "posted": 1798434214,
       "source": "Careers site",
-      "is_new": true
+      "is_new": false
     },
     {
       "company": "HSBC",
-      "title": "International Product Support(Apprentice-12 Months)",
+      "title": "Assistant Vice President Premier Relationship Manager",
       "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612735016",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612735016",
-      "posted": 1796208165,
-      "source": "Careers site",
-      "is_new": true
-    },
-    {
-      "company": "HSBC",
-      "title": "Vice President Operations Procurement",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612934863",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612934863",
-      "posted": 1798004270,
-      "source": "Careers site",
-      "is_new": true
-    },
-    {
-      "company": "HSBC",
-      "title": "Assistant Manager Employee Workplace Solutions, MSF",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612447483",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612447483",
-      "posted": 1791734631,
+      "id": "hsbc-563774612934708",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612934708",
+      "posted": 1798000881,
       "source": "Careers site",
       "is_new": false
     },
     {
       "company": "HSBC",
-      "title": "Assistant Manager, Global Sustainability (Apprentice - 12 Months)",
+      "title": "Business Development",
       "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612562737",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612562737",
-      "posted": 1793350138,
+      "id": "hsbc-563774612856422",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612856422",
+      "posted": 1797542501,
       "source": "Careers site",
       "is_new": false
     },
     {
       "company": "HSBC",
-      "title": "CA Industrial Trainee",
+      "title": "Head Collaboration and International connectivity",
       "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612362200",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612362200",
-      "posted": 1790605574,
+      "id": "hsbc-563774612831787",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612831787",
+      "posted": 1797425341,
       "source": "Careers site",
       "is_new": false
     },
     {
       "company": "HSBC",
-      "title": "Manager Employee Workplace Solutions, MSF",
+      "title": "Sales Manager - Institutional Sales",
       "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612447461",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612447461",
-      "posted": 1791732488,
-      "source": "Careers site",
-      "is_new": false
-    },
-    {
-      "company": "HSBC",
-      "title": "SVP and Head of Technology",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612365640",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612365640",
-      "posted": 1790614932,
+      "id": "hsbc-563774612929086",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612929086",
+      "posted": 1797935543,
       "source": "Careers site",
       "is_new": false
     },
@@ -140,11 +140,11 @@
     },
     {
       "company": "HSBC",
-      "title": "Vice President- Equities",
+      "title": "Virtual Relationship Manager OI",
       "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612593247",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612593247",
-      "posted": 1793829401,
+      "id": "hsbc-563774612537508",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612537508",
+      "posted": 1792995008,
       "source": "Careers site",
       "is_new": false
     },
@@ -161,13 +161,33 @@
     },
     {
       "company": "JPMorgan",
+      "title": "Fund Servicing Analyst",
+      "location": "Mumbai, Maharashtra, India",
+      "id": "jpm-210820279",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820279",
+      "posted": "2026-12-30",
+      "source": "Careers site",
+      "is_new": true
+    },
+    {
+      "company": "JPMorgan",
       "title": "Senior Lead Software Engineer - Full Stack Java, AI",
       "location": "Mumbai, Maharashtra, India",
       "id": "jpm-210819219",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819219",
       "posted": "2026-12-29",
       "source": "Careers site",
-      "is_new": true
+      "is_new": false
+    },
+    {
+      "company": "JPMorgan",
+      "title": "Software Engineer III-UI/UX design and developer, AI",
+      "location": "Mumbai, Maharashtra, India",
+      "id": "jpm-210814291",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814291",
+      "posted": "2026-12-30",
+      "source": "Careers site",
+      "is_new": false
     },
     {
       "company": "JPMorgan",
@@ -177,7 +197,7 @@
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819982",
       "posted": "2026-12-29",
       "source": "Careers site",
-      "is_new": true
+      "is_new": false
     },
     {
       "company": "JPMorgan",
@@ -186,96 +206,6 @@
       "id": "jpm-210819028",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819028",
       "posted": "2026-12-29",
-      "source": "Careers site",
-      "is_new": true
-    },
-    {
-      "company": "JPMorgan",
-      "title": "Commercial & Investment Bank Chief Analytics Office- AI Governance - Senior Associate",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "jpm-210817852",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817852",
-      "posted": "2026-12-28",
-      "source": "Careers site",
-      "is_new": false
-    },
-    {
-      "company": "JPMorgan",
-      "title": "Lead Technical Program Manager",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "jpm-210812781",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812781",
-      "posted": "2026-12-28",
-      "source": "Careers site",
-      "is_new": false
-    },
-    {
-      "company": "JPMorgan",
-      "title": "Payment Lifecycle Analyst - Sanctions Team Lead",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "jpm-210819763",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819763",
-      "posted": "2026-12-28",
-      "source": "Careers site",
-      "is_new": false
-    },
-    {
-      "company": "JPMorgan",
-      "title": "Payment Lifecycle Specialist",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "jpm-210819977",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819977",
-      "posted": "2026-12-28",
-      "source": "Careers site",
-      "is_new": false
-    },
-    {
-      "company": "JPMorgan",
-      "title": "Relationship Partner - Analyst",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "jpm-210789446",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210789446",
-      "posted": "2026-12-28",
-      "source": "Careers site",
-      "is_new": false
-    },
-    {
-      "company": "JPMorgan",
-      "title": "Senior Lead Site Reliability Engineer",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "jpm-210818688",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818688",
-      "posted": "2026-12-28",
-      "source": "Careers site",
-      "is_new": false
-    },
-    {
-      "company": "JPMorgan",
-      "title": "Site Reliability Engineer II",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "jpm-210808681",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808681",
-      "posted": "2026-12-28",
-      "source": "Careers site",
-      "is_new": false
-    },
-    {
-      "company": "JPMorgan",
-      "title": "Trade Lifecycle Analyst",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "jpm-210819972",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819972",
-      "posted": "2026-12-28",
-      "source": "Careers site",
-      "is_new": false
-    },
-    {
-      "company": "JPMorgan",
-      "title": "Trading Lifecycle Associate -Marketing Materials Support",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "jpm-210817957",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817957",
-      "posted": "2026-12-28",
       "source": "Careers site",
       "is_new": false
     },
