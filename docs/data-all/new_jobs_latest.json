@@ -1,38 +1,56 @@
 [
   {
     "company": "JPMorgan",
-    "title": "Fund Servicing Analyst",
+    "title": "Associate - Business Management - Data Analytics & Transformation",
     "location": "Mumbai, Maharashtra, India",
-    "id": "jpm-210820279",
-    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820279",
+    "id": "jpm-210812261",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812261",
+    "posted": "2026-12-31",
+    "source": "Careers site"
+  },
+  {
+    "company": "JPMorgan",
+    "title": "Operations Automation Analyst",
+    "location": "Mumbai, Maharashtra, India",
+    "id": "jpm-210816199",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816199",
+    "posted": "2026-12-31",
+    "source": "Careers site"
+  },
+  {
+    "company": "JPMorgan",
+    "title": "Fund Servicing Associate",
+    "location": "Mumbai, Maharashtra, India",
+    "id": "jpm-210820275",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820275",
+    "posted": "2026-12-31",
+    "source": "Careers site"
+  },
+  {
+    "company": "JPMorgan",
+    "title": "India Branch - Fixed Income & Derivatives Operations  Associate",
+    "location": "Mumbai, Maharashtra, India",
+    "id": "jpm-210820619",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820619",
+    "posted": "2026-12-31",
+    "source": "Careers site"
+  },
+  {
+    "company": "JPMorgan",
+    "title": "Performance & Attribution - Reporting & Analysis - Team Leader",
+    "location": "Mumbai, Maharashtra, India",
+    "id": "jpm-210818260",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818260",
     "posted": "2026-12-30",
     "source": "Careers site"
   },
   {
-    "company": "HSBC",
-    "title": "AVP Senior Premier Relationship Manager",
+    "company": "JPMorgan",
+    "title": "Client Service Representative",
     "location": "Mumbai, Maharashtra, India",
-    "id": "hsbc-563774612945566",
-    "url": "https://portal.careers.hsbc.com/careers/job/563774612945566",
-    "posted": 1798453724,
-    "source": "Careers site"
-  },
-  {
-    "company": "HSBC",
-    "title": "Vice President and Area Head Mumbai-\t Mobile Sales Force",
-    "location": "Mumbai, Maharashtra, India",
-    "id": "hsbc-563774612938916",
-    "url": "https://portal.careers.hsbc.com/careers/job/563774612938916",
-    "posted": 1798085250,
-    "source": "Careers site"
-  },
-  {
-    "company": "HSBC",
-    "title": "Head - Sales Network Management",
-    "location": "Mumbai, Maharashtra, India",
-    "id": "hsbc-563774612941574",
-    "url": "https://portal.careers.hsbc.com/careers/job/563774612941574",
-    "posted": 1798120652,
+    "id": "jpm-210819450",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819450",
+    "posted": "2026-12-30",
     "source": "Careers site"
   }
 ]
