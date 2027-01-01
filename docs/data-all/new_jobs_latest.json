@@ -1,56 +1,29 @@
 [
   {
     "company": "JPMorgan",
-    "title": "Associate - Business Management - Data Analytics & Transformation",
+    "title": "Software Engineer III-Digital Accessibility Tester",
     "location": "Mumbai, Maharashtra, India",
-    "id": "jpm-210812261",
-    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812261",
+    "id": "jpm-210819739",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819739",
+    "posted": "2027-01-01",
+    "source": "Careers site"
+  },
+  {
+    "company": "JPMorgan",
+    "title": "India Branch - Regulatory Reporting Market Operations Analyst",
+    "location": "Mumbai, Maharashtra, India",
+    "id": "jpm-210820630",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820630",
     "posted": "2026-12-31",
     "source": "Careers site"
   },
   {
-    "company": "JPMorgan",
-    "title": "Operations Automation Analyst",
+    "company": "HSBC",
+    "title": "AM Premier Services",
     "location": "Mumbai, Maharashtra, India",
-    "id": "jpm-210816199",
-    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816199",
-    "posted": "2026-12-31",
-    "source": "Careers site"
-  },
-  {
-    "company": "JPMorgan",
-    "title": "Fund Servicing Associate",
-    "location": "Mumbai, Maharashtra, India",
-    "id": "jpm-210820275",
-    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820275",
-    "posted": "2026-12-31",
-    "source": "Careers site"
-  },
-  {
-    "company": "JPMorgan",
-    "title": "India Branch - Fixed Income & Derivatives Operations  Associate",
-    "location": "Mumbai, Maharashtra, India",
-    "id": "jpm-210820619",
-    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820619",
-    "posted": "2026-12-31",
-    "source": "Careers site"
-  },
-  {
-    "company": "JPMorgan",
-    "title": "Performance & Attribution - Reporting & Analysis - Team Leader",
-    "location": "Mumbai, Maharashtra, India",
-    "id": "jpm-210818260",
-    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818260",
-    "posted": "2026-12-30",
-    "source": "Careers site"
-  },
-  {
-    "company": "JPMorgan",
-    "title": "Client Service Representative",
-    "location": "Mumbai, Maharashtra, India",
-    "id": "jpm-210819450",
-    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819450",
-    "posted": "2026-12-30",
+    "id": "hsbc-563774612768983",
+    "url": "https://portal.careers.hsbc.com/careers/job/563774612768983",
+    "posted": 1796646756,
     "source": "Careers site"
   }
 ]

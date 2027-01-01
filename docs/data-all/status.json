@@ -1,78 +1,78 @@
 {
   "JPMorgan": {
-    "checked_at": "2026-12-31T11:33:14.020954+00:00",
+    "checked_at": "2027-01-01T11:49:30.711438+00:00",
     "ok": true,
     "error": null,
-    "matches_found": 7
+    "matches_found": 6
   },
   "Morgan Stanley": {
-    "checked_at": "2026-12-31T11:33:14.020954+00:00",
+    "checked_at": "2027-01-01T11:49:30.711438+00:00",
     "ok": false,
     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs",
     "matches_found": 0
   },
   "Deutsche Bank": {
-    "checked_at": "2026-12-31T11:33:14.020954+00:00",
+    "checked_at": "2027-01-01T11:49:30.711438+00:00",
     "ok": false,
     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs",
     "matches_found": 0
   },
   "HSBC": {
-    "checked_at": "2026-12-31T11:33:14.020954+00:00",
+    "checked_at": "2027-01-01T11:49:30.711438+00:00",
     "ok": true,
     "error": null,
     "matches_found": 10
   },
   "Bank of America": {
-    "checked_at": "2026-12-31T11:33:14.020954+00:00",
+    "checked_at": "2027-01-01T11:49:30.711438+00:00",
     "ok": true,
     "error": null,
     "matches_found": 1
   },
   "SBI Mutual Fund": {
-    "checked_at": "2026-12-31T11:33:14.020954+00:00",
+    "checked_at": "2027-01-01T11:49:30.711438+00:00",
     "ok": false,
     "error": "Naukri: ReadTimeout: HTTPSConnectionPool(host='www.naukri.com', port=443): Read timed out. (read timeout=20); Indeed: HTTPError: 403 Client Error: Forbidden for url: https://in.indeed.com/jobs?q=%22SBI+Mutual+Fund%22&l=Mumbai",
     "matches_found": 1
   },
   "ICICI Prudential Asset Management": {
-    "checked_at": "2026-12-31T11:33:14.020954+00:00",
+    "checked_at": "2027-01-01T11:49:30.711438+00:00",
     "ok": false,
     "error": "Naukri: ReadTimeout: HTTPSConnectionPool(host='www.naukri.com', port=443): Read timed out. (read timeout=20); Indeed: HTTPError: 403 Client Error: Forbidden for url: https://in.indeed.com/jobs?q=%22ICICI+Prudential+Asset+Management%22&l=Mumbai",
     "matches_found": 1
   },
   "HDFC Asset Management": {
-    "checked_at": "2026-12-31T11:33:14.020954+00:00",
+    "checked_at": "2027-01-01T11:49:30.711438+00:00",
     "ok": false,
     "error": "Naukri: ReadTimeout: HTTPSConnectionPool(host='www.naukri.com', port=443): Read timed out. (read timeout=20); Indeed: HTTPError: 403 Client Error: Forbidden for url: https://in.indeed.com/jobs?q=%22HDFC+Asset+Management%22&l=Mumbai",
     "matches_found": 1
   },
   "Nippon India Mutual Fund": {
-    "checked_at": "2026-12-31T11:33:14.020954+00:00",
+    "checked_at": "2027-01-01T11:49:30.711438+00:00",
     "ok": false,
     "error": "Naukri: ReadTimeout: HTTPSConnectionPool(host='www.naukri.com', port=443): Read timed out. (read timeout=20); Indeed: HTTPError: 403 Client Error: Forbidden for url: https://in.indeed.com/jobs?q=%22Nippon+India+Mutual+Fund%22&l=Mumbai",
     "matches_found": 1
   },
   "Kotak Mahindra Asset Management": {
-    "checked_at": "2026-12-31T11:33:14.020954+00:00",
+    "checked_at": "2027-01-01T11:49:30.711438+00:00",
     "ok": false,
     "error": "Naukri: ReadTimeout: HTTPSConnectionPool(host='www.naukri.com', port=443): Read timed out. (read timeout=20); Indeed: HTTPError: 403 Client Error: Forbidden for url: https://in.indeed.com/jobs?q=%22Kotak+Mahindra+Asset+Management%22&l=Mumbai",
     "matches_found": 1
   },
   "Aditya Birla Sun Life Mutual Fund": {
-    "checked_at": "2026-12-31T11:33:14.020954+00:00",
+    "checked_at": "2027-01-01T11:49:30.711438+00:00",
     "ok": false,
     "error": "Naukri: ReadTimeout: HTTPSConnectionPool(host='www.naukri.com', port=443): Read timed out. (read timeout=20); Indeed: HTTPError: 403 Client Error: Forbidden for url: https://in.indeed.com/jobs?q=%22Aditya+Birla+Sun+Life+Mutual+Fund%22&l=Mumbai",
     "matches_found": 1
   },
   "UTI Asset Management": {
-    "checked_at": "2026-12-31T11:33:14.020954+00:00",
+    "checked_at": "2027-01-01T11:49:30.711438+00:00",
     "ok": false,
     "error": "Naukri: ReadTimeout: HTTPSConnectionPool(host='www.naukri.com', port=443): Read timed out. (read timeout=20); Indeed: HTTPError: 403 Client Error: Forbidden for url: https://in.indeed.com/jobs?q=%22UTI+Asset+Management%22&l=Mumbai",
     "matches_found": 1
   },
   "Axis Asset Management": {
-    "checked_at": "2026-12-31T11:33:14.020954+00:00",
+    "checked_at": "2027-01-01T11:49:30.711438+00:00",
     "ok": false,
     "error": "Naukri: ReadTimeout: HTTPSConnectionPool(host='www.naukri.com', port=443): Read timed out. (read timeout=20); Indeed: HTTPError: 403 Client Error: Forbidden for url: https://in.indeed.com/jobs?q=%22Axis+Asset+Management%22&l=Mumbai",
     "matches_found": 1
