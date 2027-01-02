@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:49:30.711438+00:00",
+  "generated_at": "2027-01-02T10:48:37.196275+00:00",
   "location_filter": "Mumbai",
   "keywords": [],
   "note": "All open roles, no keyword filter. Banks are live-scraped; AMCs are aggregated best-effort from Naukri/Indeed, plus a manual LinkedIn search link.",
@@ -50,21 +50,21 @@
     },
     {
       "company": "HSBC",
-      "title": "AM Premier Services",
+      "title": "Vice President - Business Development Manager - MSF, West India",
       "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612768983",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612768983",
-      "posted": 1796646756,
+      "id": "hsbc-563774612833818",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612833818",
+      "posted": 1797426204,
       "source": "Careers site",
       "is_new": true
     },
     {
       "company": "HSBC",
-      "title": "Assistant Manager - Payment Services",
+      "title": "AM Premier Services",
       "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612834445",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612834445",
-      "posted": 1797491441,
+      "id": "hsbc-563774612768983",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612768983",
+      "posted": 1796646756,
       "source": "Careers site",
       "is_new": false
     },
@@ -80,21 +80,21 @@
     },
     {
       "company": "HSBC",
-      "title": "Assistant Vice President - Strategic Business Intelligence",
+      "title": "Assistant Vice President Premier Relationship Manager",
       "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612819961",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612819961",
-      "posted": 1797242665,
+      "id": "hsbc-563774612934708",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612934708",
+      "posted": 1798000881,
       "source": "Careers site",
       "is_new": false
     },
     {
       "company": "HSBC",
-      "title": "Manager Payment Services",
+      "title": "Global Trade Solutions Sales Manager",
       "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612830038",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612830038",
-      "posted": 1797412330,
+      "id": "hsbc-563774612935102",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612935102",
+      "posted": 1798008026,
       "source": "Careers site",
       "is_new": false
     },
@@ -110,11 +110,21 @@
     },
     {
       "company": "HSBC",
-      "title": "Senior Associate Payment Services",
+      "title": "Sales Manager - Institutional Sales",
       "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612834653",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612834653",
-      "posted": 1797493974,
+      "id": "hsbc-563774612929086",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612929086",
+      "posted": 1797935543,
+      "source": "Careers site",
+      "is_new": false
+    },
+    {
+      "company": "HSBC",
+      "title": "Sales Manager, Corporates, GPS",
+      "location": "Mumbai, Maharashtra, India",
+      "id": "hsbc-563774612937318",
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612937318",
+      "posted": 1798019768,
       "source": "Careers site",
       "is_new": false
     },
@@ -125,16 +135,6 @@
       "id": "hsbc-563774612899607",
       "url": "https://portal.careers.hsbc.com/careers/job/563774612899607",
       "posted": 1797823099,
-      "source": "Careers site",
-      "is_new": false
-    },
-    {
-      "company": "HSBC",
-      "title": "Vice President - Payment Services",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "hsbc-563774612832495",
-      "url": "https://portal.careers.hsbc.com/careers/job/563774612832495",
-      "posted": 1797433103,
       "source": "Careers site",
       "is_new": false
     },
@@ -161,20 +161,10 @@
     },
     {
       "company": "JPMorgan",
-      "title": "India Branch - Regulatory Reporting Market Operations Analyst",
+      "title": "Data Engineer III",
       "location": "Mumbai, Maharashtra, India",
-      "id": "jpm-210820630",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820630",
-      "posted": "2026-12-31",
-      "source": "Careers site",
-      "is_new": true
-    },
-    {
-      "company": "JPMorgan",
-      "title": "Software Engineer III-Digital Accessibility Tester",
-      "location": "Mumbai, Maharashtra, India",
-      "id": "jpm-210819739",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819739",
+      "id": "jpm-210814467",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814467",
       "posted": "2027-01-01",
       "source": "Careers site",
       "is_new": true
@@ -211,11 +201,31 @@
     },
     {
       "company": "JPMorgan",
+      "title": "India Branch - Regulatory Reporting Market Operations Analyst",
+      "location": "Mumbai, Maharashtra, India",
+      "id": "jpm-210820630",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820630",
+      "posted": "2026-12-31",
+      "source": "Careers site",
+      "is_new": false
+    },
+    {
+      "company": "JPMorgan",
       "title": "Operations Automation Analyst",
       "location": "Mumbai, Maharashtra, India",
       "id": "jpm-210816199",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816199",
       "posted": "2026-12-31",
+      "source": "Careers site",
+      "is_new": false
+    },
+    {
+      "company": "JPMorgan",
+      "title": "Software Engineer III-Digital Accessibility Tester",
+      "location": "Mumbai, Maharashtra, India",
+      "id": "jpm-210819739",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819739",
+      "posted": "2027-01-01",
       "source": "Careers site",
       "is_new": false
     },
